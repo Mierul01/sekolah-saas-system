@@ -246,7 +246,7 @@ export default function Layout() {
           <BrandMark />
           <div>
             <strong>{SCHOOL_NAME}</strong>
-            <span>SchoolManage</span>
+            <span>e-Sekolah</span>
           </div>
         </div>
         <nav className="sidebar-nav">

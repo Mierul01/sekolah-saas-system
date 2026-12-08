@@ -22,7 +22,7 @@ export const firebaseReady = Boolean(firebaseConfig.apiKey && firebaseConfig.pro
 
 // Product-level branding (the SaaS itself, as opposed to SCHOOL_NAME which is
 // the individual school/tenant using it once logged in).
-export const PRODUCT_NAME = 'SchoolManage'
+export const PRODUCT_NAME = 'e-Sekolah'
 export const PRODUCT_TAGLINE = 'Satu Sistem, Semua Urusan Sekolah'
 
 const app = firebaseReady ? initializeApp(firebaseConfig) : null

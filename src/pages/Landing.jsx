@@ -136,7 +136,7 @@ export default function Landing() {
               <figure className="landing-browser">
                 <div className="landing-browser-bar" aria-hidden="true">
                   <span /><span /><span />
-                  <i>schoolmanage / papan-pemuka</i>
+                  <i>e-sekolah / papan-pemuka</i>
                 </div>
                 <img src="/dashboard-preview.png" alt={c.shotAlt} width="1917" height="906" fetchpriority="high" />
               </figure>

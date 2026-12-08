@@ -1,4 +1,4 @@
-// SchoolManage mark: a gold roof (the school) over an open white book
+// e-Sekolah mark: a gold roof (the school) over an open white book
 // (learning) on navy. Flat, two colours. Same drawing as
 // public/icons/icon.svg and public/favicon.svg.
 export default function BrandMark({ className = '', title }) {

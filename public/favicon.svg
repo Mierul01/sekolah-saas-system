@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- SchoolManage mark: a roof (the school) over an open book (learning). Flat, two colours. -->
+  <!-- e-Sekolah mark: a roof (the school) over an open book (learning). Flat, two colours. -->
   <rect width="64" height="64" rx="14" fill="#0f2a56"/>
   <path d="M14 28.5L32 16.5l18 12" fill="none" stroke="#f2a93b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M15 34.5c6-2.6 11.3-2.1 15.6 1.4v14.4c-4.3-3.2-9.6-3.7-15.6-1.4z" fill="#ffffff"/>

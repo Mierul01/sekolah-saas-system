@@ -1,4 +1,4 @@
-# SchoolManage
+# e-Sekolah
 
 A day-to-day operations system for SMKA Tok Bachok that replaces a scattered set of Google Forms,
 Looker Studio dashboards, and shared Drive folders with one login-based web app. Teachers submit

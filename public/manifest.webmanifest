@@ -1,6 +1,6 @@
 {
-  "name": "SchoolManage",
-  "short_name": "SchoolManage",
+  "name": "e-Sekolah",
+  "short_name": "e-Sekolah",
   "description": "Sistem pengurusan sekolah SMKA Tok Bachok",
   "start_url": "/app",
   "scope": "/",
