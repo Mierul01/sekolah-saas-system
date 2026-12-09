@@ -138,7 +138,7 @@ export default function Landing() {
                   <span /><span /><span />
                   <i>e-sekolah / papan-pemuka</i>
                 </div>
-                <img src="/dashboard-preview.png" alt={c.shotAlt} width="1917" height="906" fetchpriority="high" />
+                <img src="/dashboard-preview.png" alt={c.shotAlt} width="1917" height="906" fetchPriority="high" />
               </figure>
               <div className="landing-float landing-float-notif" aria-hidden="true">
                 <span className="landing-float-ic tone-blue"><Icon path={ICONS.bell} size={16} /></span>
