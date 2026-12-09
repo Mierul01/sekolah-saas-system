@@ -94,7 +94,11 @@ export function exportTimetableGridPdf(filename, schoolName, groups, language = 
   const margin = 8
   const dayColWidth = 18
 
-  const heading = language === 'en' ? `TIMETABLE - ${schoolName.toUpperCase()}` : `JADUAL WAKTU ${schoolName.toUpperCase()}`
+  // The school name is optional; without one the heading is just "Jadual Waktu".
+  const school = (schoolName || '').trim().toUpperCase()
+  const heading = language === 'en'
+    ? (school ? `TIMETABLE - ${school}` : 'TIMETABLE')
+    : (school ? `JADUAL WAKTU ${school}` : 'JADUAL WAKTU')
   const classTeacherLabel = language === 'en' ? 'Class Teacher' : 'Guru Kelas'
 
   groups.forEach((group, idx) => {

@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { NavLink, Outlet, useLocation } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
 import { useLanguage } from '../context/LanguageContext'
-import { SCHOOL_NAME, firebaseReady } from '../lib/firebase'
+import { PRODUCT_NAME, firebaseReady } from '../lib/firebase'
 import { collection, getDocs, db } from '../lib/db'
 import { seedSampleData, ensurePersonalRecords, ensureTimetableData, ensureFullClassTimetable, ensureTestClass } from '../lib/seedData'
 import AccountMenu from './AccountMenu'
@@ -12,7 +12,7 @@ import NotificationBell from './NotificationBell'
 import SidebarToday from './SidebarToday'
 
 const SEED_FLAG = 'ldb_sample_seeded'
-const NAV_SECTIONS = ['main', 'daily', 'school', 'links']
+const NAV_SECTIONS = ['main', 'daily', 'school']
 
 function getNavStructure(t) {
   return [
@@ -78,17 +78,6 @@ function getNavStructure(t) {
       ],
     },
     { type: 'link', to: '/app/pelajar', label: t('nav.pelajar'), icon: 'users', adminOnly: true, section: 'school' },
-    {
-      type: 'group',
-      section: 'links',
-      key: 'externalLinks',
-      label: t('nav.externalLinks'),
-      icon: 'externalLink',
-      children: [
-        { href: 'https://aimanbum.github.io/unitkurikulumtb/', label: t('nav.linkKurikulumSite'), external: true },
-        { href: 'https://aimanbum.github.io/tmuatb/', label: t('nav.linkTmua'), external: true },
-      ],
-    },
   ]
 }
 
@@ -198,7 +187,7 @@ export default function Layout() {
   const location = useLocation()
   const navStructure = getNavStructure(t)
   const pageMeta = getPageMeta(location.pathname, navStructure, t)
-  const sectionLabels = { daily: t('nav.sectionDaily'), school: t('nav.sectionSchool'), links: t('nav.sectionLinks') }
+  const sectionLabels = { daily: t('nav.sectionDaily'), school: t('nav.sectionSchool') }
 
   // Escape closes the phone menu sheet, like the overlay tap does.
   useEffect(() => {
@@ -245,8 +234,8 @@ export default function Layout() {
         <div className="sidebar-brand">
           <BrandMark />
           <div>
-            <strong>{SCHOOL_NAME}</strong>
-            <span>e-Sekolah</span>
+            <strong>{PRODUCT_NAME}</strong>
+            <span>{t('brand.subtitle')}</span>
           </div>
         </div>
         <nav className="sidebar-nav">

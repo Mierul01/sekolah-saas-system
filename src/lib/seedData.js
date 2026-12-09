@@ -47,20 +47,20 @@ function slugFromEmail(email) {
 }
 
 const DEMO_TEACHERS = [
-  { name: 'Cikgu Faizal Rahman', email: 'faizal.demo@smkatokbachok.edu.my' },
-  { name: 'Cikgu Nurul Huda', email: 'nurul.demo@smkatokbachok.edu.my' },
-  { name: 'Cikgu Hafiz Zulkifli', email: 'hafiz.demo@smkatokbachok.edu.my' },
-  { name: 'Cikgu Aina Syazwani', email: 'aina.demo@smkatokbachok.edu.my' },
-  { name: 'Cikgu Farid Iskandar', email: 'farid.demo@smkatokbachok.edu.my' },
-  { name: 'Cikgu Balqis Natasha', email: 'balqis.demo@smkatokbachok.edu.my' },
-  { name: 'Cikgu Syafiq Adam', email: 'syafiq.demo@smkatokbachok.edu.my' },
-  { name: 'Cikgu Wan Aisyah', email: 'aisyah.demo@smkatokbachok.edu.my' },
+  { name: 'Cikgu Faizal Rahman', email: 'faizal.demo@sekolah.test' },
+  { name: 'Cikgu Nurul Huda', email: 'nurul.demo@sekolah.test' },
+  { name: 'Cikgu Hafiz Zulkifli', email: 'hafiz.demo@sekolah.test' },
+  { name: 'Cikgu Aina Syazwani', email: 'aina.demo@sekolah.test' },
+  { name: 'Cikgu Farid Iskandar', email: 'farid.demo@sekolah.test' },
+  { name: 'Cikgu Balqis Natasha', email: 'balqis.demo@sekolah.test' },
+  { name: 'Cikgu Syafiq Adam', email: 'syafiq.demo@sekolah.test' },
+  { name: 'Cikgu Wan Aisyah', email: 'aisyah.demo@sekolah.test' },
 ]
 
 // Ready-made logins for local test mode (listed in README). They exist only
 // in the browser's localStorage, never in Firebase.
 const DEMO_TEACHER_PASSWORD = 'Demo123'
-const TEST_ADMIN = { name: 'Pentadbir Ujian', email: 'admin.ujian@smkatokbachok.edu.my', password: 'Ujian123', role: 'admin' }
+const TEST_ADMIN = { name: 'Pentadbir Ujian', email: 'admin.ujian@sekolah.test', password: 'Ujian123', role: 'admin' }
 
 // Creates the test admin and demo teacher accounts if missing, so the login
 // form works in a fresh browser before anyone has registered.

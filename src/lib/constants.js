@@ -1,6 +1,6 @@
 // Single hardcoded tenant for now — every new account and every existing
 // document is assigned this school. Multi-school selection UI is a deferred
-// feature; see SCHOOL_NAME in lib/firebase.js for the matching display name.
+// feature. This ID is internal only (never shown) and existing records use it.
 export const DEFAULT_SCHOOL_ID = 'smka-tok-bachok'
 
 export const SUBJECTS = [

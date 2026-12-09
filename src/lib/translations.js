@@ -17,6 +17,7 @@ export const translations = {
     brand: {
       systemName: 'One-Stop System',
       tagline: 'Satu Sistem, Semua Urusan Sekolah',
+      subtitle: 'Sistem Pengurusan Sekolah',
     },
     nav: {
       dashboard: 'Papan Pemuka',
@@ -31,10 +32,7 @@ export const translations = {
       kurikulum: 'Unit Kurikulum',
       jadual: 'Jadual Waktu',
       pelajar: 'Maklumat Pelajar',
-      externalLinks: 'Pautan Luar',
-      linkKurikulumSite: 'Unit Kurikulum (Laman Rasmi)',
-      linkTmua: 'TMUA Tok Bachok',
-      sectionDaily: 'Rekod Harian', sectionSchool: 'Sekolah', sectionLinks: 'Pautan',
+      sectionDaily: 'Rekod Harian', sectionSchool: 'Sekolah',
     },
     sidebarToday: {
       title: 'Hari Ini',
@@ -56,7 +54,7 @@ export const translations = {
       tagline: 'Pusat sehenti pengurusan sekolah',
       showcaseTitle: 'Selamat kembali.',
       showcaseBody: 'Log masuk untuk teruskan e-RPH, kehadiran, kokurikulum dan urusan harian sekolah anda, semuanya di satu tempat.',
-      showcaseFooter: 'Digunakan setiap hari oleh guru dan pentadbir {school}.',
+      showcaseFooter: 'Digunakan setiap hari oleh guru dan pentadbir sekolah.',
       googleSignIn: 'Log Masuk dengan Google',
       useSchoolEmail: 'Gunakan e-mel rasmi sekolah (@{domain})',
       tabLogin: 'Log Masuk', tabRegister: 'Daftar',
@@ -402,6 +400,7 @@ export const translations = {
     brand: {
       systemName: 'One-Stop System',
       tagline: 'One System, All School Matters',
+      subtitle: 'School Management System',
     },
     nav: {
       dashboard: 'Dashboard',
@@ -416,10 +415,7 @@ export const translations = {
       kurikulum: 'Curriculum Unit',
       jadual: 'Timetable',
       pelajar: 'Student Records',
-      externalLinks: 'External Links',
-      linkKurikulumSite: 'Curriculum Unit (Official Site)',
-      linkTmua: 'TMUA Tok Bachok',
-      sectionDaily: 'Daily Records', sectionSchool: 'School', sectionLinks: 'Links',
+      sectionDaily: 'Daily Records', sectionSchool: 'School',
     },
     sidebarToday: {
       title: 'Today',
@@ -441,7 +437,7 @@ export const translations = {
       tagline: "Your school's single management hub",
       showcaseTitle: 'Welcome back.',
       showcaseBody: "Log in to pick up where you left off: e-RPH, attendance, co-curriculum and the rest of your school's daily work, all in one place.",
-      showcaseFooter: 'Used every day by the teachers and admins of {school}.',
+      showcaseFooter: 'Used every day by school teachers and admins.',
       googleSignIn: 'Sign in with Google',
       useSchoolEmail: 'Use your official school email (@{domain})',
       tabLogin: 'Log In', tabRegister: 'Register',

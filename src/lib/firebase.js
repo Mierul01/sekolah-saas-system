@@ -12,7 +12,6 @@ const firebaseConfig = {
 }
 
 export const ALLOWED_EMAIL_DOMAIN = import.meta.env.VITE_ALLOWED_EMAIL_DOMAIN || ''
-export const SCHOOL_NAME = import.meta.env.VITE_SCHOOL_NAME || 'SMKA Tok Bachok'
 
 // The developer's own account — the only one that can flip the system-wide
 // kill switch (see system/status in Firestore + AuthContext) and that stays
@@ -20,8 +19,8 @@ export const SCHOOL_NAME = import.meta.env.VITE_SCHOOL_NAME || 'SMKA Tok Bachok'
 export const DEVELOPER_EMAIL = import.meta.env.VITE_DEVELOPER_EMAIL || ''
 export const firebaseReady = Boolean(firebaseConfig.apiKey && firebaseConfig.projectId)
 
-// Product-level branding (the SaaS itself, as opposed to SCHOOL_NAME which is
-// the individual school/tenant using it once logged in).
+// Product branding. The system is for any school, so no school name is
+// built in anywhere in the interface.
 export const PRODUCT_NAME = 'e-Sekolah'
 export const PRODUCT_TAGLINE = 'Satu Sistem, Semua Urusan Sekolah'
 

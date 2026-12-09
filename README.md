@@ -1,6 +1,6 @@
 # e-Sekolah
 
-A day-to-day operations system for SMKA Tok Bachok that replaces a scattered set of Google Forms,
+A day-to-day operations system for schools that replaces a scattered set of Google Forms,
 Looker Studio dashboards, and shared Drive folders with one login-based web app. Teachers submit
 their daily records (lesson plans, class check-ins, assembly attendance, co-curriculum reports)
 from any device, and admins get live dashboards instead of manually collating spreadsheets.
@@ -57,8 +57,7 @@ setup: submit e-RPH, log an MMI check-in, generate an assembly code and check in
 - **Jadual Waktu**: weekly teaching timetable with two views (by class, by teacher), automatic
   clash detection when adding a slot, and Excel/PDF export of the full grid
 - **Unit Kurikulum**: subject/department reference hub; admins can attach a Google Drive folder
-  link to each subject inline, everyone else sees "Buka Folder" once it's set, plus a Pautan Luar
-  menu for the school's other external sites
+  link to each subject inline, everyone else sees "Buka Folder" once it's set
 - **Maklumat Pelajar**: admin-only student records (add, edit, delete, search, filter by form and
   class)
 - **Profil**: full teacher record (contact info, employment details, subjects/classes taught,
@@ -71,9 +70,9 @@ setup: submit e-RPH, log an MMI check-in, generate an assembly code and check in
 
 ## Not yet built
 
-The **Tahfiz/Quran-memorization tracking portal (TMUATB)**, covering individual hafazan records,
-halaqah groupings, khatam certification and monthly performance, remains from the school's
-original link-in-bio page and hasn't been built here. The data model (Firestore + role-based,
+A **Tahfiz/Quran-memorization tracking module**, covering individual hafazan records, halaqah
+groupings, khatam certification and monthly performance, is planned but not built yet. The data
+model (Firestore + role-based,
 `schoolId`-scoped rules) is set up so it can be added as new collections and pages without
 restructuring anything already built.
 
@@ -94,8 +93,7 @@ cp .env.example .env
 Fill in the Firebase values you just copied, plus:
 
 - `VITE_ALLOWED_EMAIL_DOMAIN`: only Google accounts ending in `@yourdomain` can sign in
-  (e.g. `smkatb.edu.my`). Leave blank to allow any Google account (not recommended).
-- `VITE_SCHOOL_NAME`: shown on the login screen and sidebar.
+  (e.g. `moe-dl.edu.my`). Leave blank to allow any Google account.
 
 ## 3. Set the Firestore security rules
 

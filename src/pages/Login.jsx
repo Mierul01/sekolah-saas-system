@@ -4,7 +4,7 @@ import TransitionLink from '../components/TransitionLink'
 import { playPageWipe } from '../lib/pageTransition'
 import { useAuth } from '../context/AuthContext'
 import { useLanguage } from '../context/LanguageContext'
-import { PRODUCT_NAME, SCHOOL_NAME, ALLOWED_EMAIL_DOMAIN, firebaseReady } from '../lib/firebase'
+import { PRODUCT_NAME, ALLOWED_EMAIL_DOMAIN, firebaseReady } from '../lib/firebase'
 import { getRememberedCredentials, setRememberedCredentials, clearRememberedCredentials } from '../lib/localAuth'
 import BrandMark from '../components/BrandMark'
 import SearchableSelect from '../components/SearchableSelect'
@@ -246,7 +246,7 @@ export default function Login() {
           <h1>{t('login.showcaseTitle')}</h1>
           <p>{t('login.showcaseBody')}</p>
         </div>
-        <p className="login-showcase-footer">{t('login.showcaseFooter', { school: SCHOOL_NAME })}</p>
+        <p className="login-showcase-footer">{t('login.showcaseFooter')}</p>
       </div>
 
       <div className="login-form-panel">
@@ -260,8 +260,8 @@ export default function Login() {
           </div>
 
           <BrandMark className="login-mark login-mobile-brand" />
-          <h1>{SCHOOL_NAME}</h1>
-          <p className="login-sub">{PRODUCT_NAME}: {t('login.tagline')}</p>
+          <h1>{PRODUCT_NAME}</h1>
+          <p className="login-sub">{t('login.tagline')}</p>
 
           {error && <div className="alert alert-error">{error}</div>}
 

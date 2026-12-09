@@ -33,21 +33,21 @@ function pick(arr, seed) {
 }
 
 const SEED_TEACHERS = [
-  { name: 'Cikgu Faizal Rahman', email: 'faizal.seed@smkatokbachok.edu.my' },
-  { name: 'Cikgu Nurul Huda', email: 'nurul.seed@smkatokbachok.edu.my' },
-  { name: 'Cikgu Hafiz Zulkifli', email: 'hafiz.seed@smkatokbachok.edu.my' },
-  { name: 'Cikgu Aina Syazwani', email: 'aina.seed@smkatokbachok.edu.my' },
-  { name: 'Cikgu Farid Iskandar', email: 'farid.seed@smkatokbachok.edu.my' },
-  { name: 'Cikgu Balqis Natasha', email: 'balqis.seed@smkatokbachok.edu.my' },
-  { name: 'Cikgu Syafiq Adam', email: 'syafiq.seed@smkatokbachok.edu.my' },
-  { name: 'Cikgu Wan Aisyah', email: 'aisyah.seed@smkatokbachok.edu.my' },
-  { name: 'Cikgu Amirul Hakim', email: 'amirul.seed@smkatokbachok.edu.my' },
-  { name: 'Cikgu Siti Khadijah', email: 'khadijah.seed@smkatokbachok.edu.my' },
-  { name: 'Cikgu Zulhilmi Azman', email: 'zulhilmi.seed@smkatokbachok.edu.my' },
-  { name: 'Cikgu Farah Aleesya', email: 'farah.seed@smkatokbachok.edu.my' },
-  { name: 'Cikgu Danial Haqimi', email: 'danial.seed@smkatokbachok.edu.my' },
-  { name: 'Cikgu Nur Batrisyia', email: 'batrisyia.seed@smkatokbachok.edu.my' },
-  { name: 'Cikgu Adam Haikal', email: 'adam.seed@smkatokbachok.edu.my' },
+  { name: 'Cikgu Faizal Rahman', email: 'faizal.seed@sekolah.test' },
+  { name: 'Cikgu Nurul Huda', email: 'nurul.seed@sekolah.test' },
+  { name: 'Cikgu Hafiz Zulkifli', email: 'hafiz.seed@sekolah.test' },
+  { name: 'Cikgu Aina Syazwani', email: 'aina.seed@sekolah.test' },
+  { name: 'Cikgu Farid Iskandar', email: 'farid.seed@sekolah.test' },
+  { name: 'Cikgu Balqis Natasha', email: 'balqis.seed@sekolah.test' },
+  { name: 'Cikgu Syafiq Adam', email: 'syafiq.seed@sekolah.test' },
+  { name: 'Cikgu Wan Aisyah', email: 'aisyah.seed@sekolah.test' },
+  { name: 'Cikgu Amirul Hakim', email: 'amirul.seed@sekolah.test' },
+  { name: 'Cikgu Siti Khadijah', email: 'khadijah.seed@sekolah.test' },
+  { name: 'Cikgu Zulhilmi Azman', email: 'zulhilmi.seed@sekolah.test' },
+  { name: 'Cikgu Farah Aleesya', email: 'farah.seed@sekolah.test' },
+  { name: 'Cikgu Danial Haqimi', email: 'danial.seed@sekolah.test' },
+  { name: 'Cikgu Nur Batrisyia', email: 'batrisyia.seed@sekolah.test' },
+  { name: 'Cikgu Adam Haikal', email: 'adam.seed@sekolah.test' },
 ]
 
 const SEED_STUDENTS = [

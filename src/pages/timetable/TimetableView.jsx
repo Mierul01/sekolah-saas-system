@@ -2,7 +2,6 @@ import { useEffect, useMemo, useState } from 'react'
 import { addDoc, collection, deleteDoc, doc, onSnapshot, query, where, serverTimestamp, db } from '../../lib/db'
 import { useAuth } from '../../context/AuthContext'
 import { useLanguage } from '../../context/LanguageContext'
-import { SCHOOL_NAME } from '../../lib/firebase'
 import { SCHOOL_DAYS, SUBJECTS, FORMS, CLASSES, TIME_SLOTS } from '../../lib/constants'
 import { exportToExcel, exportTimetableGridPdf } from '../../lib/exportTable'
 import SearchableSelect from '../../components/SearchableSelect'
@@ -240,7 +239,7 @@ export default function TimetableView({ mode }) {
     if (printGridGroups.length === 0) return
     exportTimetableGridPdf(
       exportFilename || (mode === 'kelas' ? 'jadual-waktu-kelas' : 'jadual-waktu-guru'),
-      SCHOOL_NAME,
+      '',
       printGridGroups,
       language,
       mode
